@@ -1,0 +1,7 @@
+services:
+  insure-me:
+    image: rohitwithit/insure
+    container_name: insure-me
+    ports:
+      - "8089:8081"
+    restart: unless-stopped
